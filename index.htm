@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090d25">
+<title>English Learning Hub | Units 1 & 2</title>
+<style>
+:root{--ink:#f4efff;--muted:#c3bddb;--paper:#090d25;--card:rgba(35,39,83,.78);--teal:#c5b5ff;--mint:#34345f;--coral:#ffc0d7;--gold:#ffe3a6;--line:rgba(210,199,255,.19);--shadow:0 16px 44px rgba(0,0,0,.24)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:radial-gradient(ellipse at 50% -10%,#33366f 0%,#171b45 35%,#090d25 76%);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65;position:relative}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background-image:radial-gradient(2px 2px at 8% 17%,#fff 98%,transparent),radial-gradient(1.5px 1.5px at 22% 62%,#e9ddff 98%,transparent),radial-gradient(2px 2px at 38% 29%,#fff 98%,transparent),radial-gradient(1px 1px at 54% 76%,#fff 98%,transparent),radial-gradient(2px 2px at 71% 18%,#f8eaff 98%,transparent),radial-gradient(1.5px 1.5px at 87% 53%,#fff 98%,transparent),radial-gradient(1px 1px at 94% 12%,#fff 98%,transparent);background-size:370px 310px;opacity:.65}
+header{background:linear-gradient(120deg,rgba(15,19,54,.96),rgba(42,39,91,.83)),radial-gradient(circle at 78% 35%,#b7a5ff66,transparent 22%);color:white;padding:22px max(5vw,22px) 58px;position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+header:before{content:"";position:absolute;width:190px;height:190px;border-radius:50%;right:13%;top:65px;background:radial-gradient(circle at 35% 35%,#fff9e8,#f3e5ff 38%,#b9a8ed 68%,#8475bd 100%);box-shadow:0 0 35px #e6d9ff99,0 0 100px #b5a4ff66}
+header:after{content:"";position:absolute;width:290px;height:290px;border:1px solid #ffffff22;border-radius:50%;right:8%;top:15px;box-shadow:0 0 0 28px #ffffff08,0 0 0 58px #ffffff06}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;max-width:1120px;margin:auto;position:relative;z-index:1}
+.logo{font-weight:800;letter-spacing:.1em;font-size:.82rem;color:#e0d6ff}.tag{border:1px solid #ffffff40;border-radius:99px;padding:6px 12px;font-size:.78rem;color:#eee8ff;background:#ffffff0c}
+.hero{max-width:1120px;margin:48px auto 0;position:relative;z-index:1}.eyebrow{color:var(--gold);font-size:.78rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+h1{font-size:clamp(2.5rem,7vw,5rem);line-height:1.02;letter-spacing:-.055em;margin:12px 0 16px;max-width:760px}
+.hero h1 span{color:#d4c4ff!important;text-shadow:0 0 25px #c4aaff55}.hero p{max-width:600px;color:#ded9f2;font-size:1.04rem;margin:0}
+.hero-meta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.meta{background:#ffffff12;border:1px solid #ffffff20;border-radius:12px;padding:10px 14px;font-size:.86rem;backdrop-filter:blur(8px)}
+nav{position:sticky;top:0;z-index:10;background:rgba(14,17,47,.88);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.nav-inner{max-width:1120px;margin:auto;padding:10px 20px;display:flex;gap:8px;overflow-x:auto}
+nav a{white-space:nowrap;text-decoration:none;color:#c9c2e5;font-weight:700;font-size:.86rem;padding:9px 13px;border-radius:10px}
+nav a:hover,nav a.active{background:#484276;color:#fff}
+main{max-width:1120px;margin:38px auto;padding:0 20px 70px}
+section{scroll-margin-top:82px;margin:0 0 54px}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:18px;margin-bottom:20px}
+.kicker{color:#c8b8ff;font-size:.75rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+h2{font-size:clamp(1.7rem,4vw,2.5rem);letter-spacing:-.04em;line-height:1.1;margin:5px 0;color:#fff}
+.sub{color:var(--muted);margin:0;max-width:620px}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
+.card{background:linear-gradient(145deg,rgba(49,51,101,.88),rgba(25,31,72,.88));border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:var(--shadow);backdrop-filter:blur(12px)}
+.span-4{grid-column:span 4}.span-6{grid-column:span 6}.span-8{grid-column:span 8}.span-12{grid-column:span 12}
+.unit-card{min-height:205px;position:relative;overflow:hidden}
+.unit-card:after{content:"✦  ·  ✧";position:absolute;right:22px;bottom:18px;color:#d8caff88;font-size:1.3rem;letter-spacing:.4em}
+.unit-card .num{font-size:3.5rem;line-height:1;color:#b9a8ed33;font-weight:900;position:absolute;right:20px;top:12px}
+.unit-card h3{font-size:1.55rem;margin:22px 0 6px}.unit-card p{color:var(--muted);max-width:330px}
+.pill{display:inline-block;padding:5px 10px;border-radius:99px;background:#4c477c;color:#e5dcff;font-size:.75rem;font-weight:800;border:1px solid #cfc1ff22}
+.coral{background:#65405e;color:#ffd8e6}
+h3{margin:0 0 12px;font-size:1.15rem;color:#fff}h4{margin:16px 0 7px;color:#e7dcff}
+ul{padding-left:20px;margin:8px 0}li{margin:5px 0}
+.formula{background:rgba(13,19,52,.72);border:1px dashed #9386c8;border-radius:12px;padding:12px 14px;margin:10px 0;color:#eee8ff;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.9rem;overflow-wrap:anywhere}
+.note{border-left:4px solid var(--gold);background:rgba(111,91,74,.24);padding:12px 15px;border-radius:0 12px 12px 0;color:#ffe9bd;margin-top:14px}
+.examples{display:grid;gap:7px;margin-top:10px}.example{padding:9px 12px;background:rgba(13,19,52,.55);border:1px solid #ffffff0c;border-radius:10px;font-size:.94rem;color:#eeeaff}
+table{width:100%;border-collapse:collapse;font-size:.92rem}th,td{text-align:left;padding:11px 10px;border-bottom:1px solid var(--line);vertical-align:top}th{color:#d1c2ff;font-size:.78rem;text-transform:uppercase;letter-spacing:.07em}
+.table-wrap{overflow-x:auto}
+.vocab-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.word{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:rgba(14,20,54,.48)}.word b{display:block;color:#d6c7ff}.word small{color:var(--muted)}
+.quiz-q{padding:17px 0;border-bottom:1px solid var(--line)}.quiz-q:last-child{border:0}.quiz-q p{font-weight:700;margin:0 0 10px}.options{display:grid;gap:7px}
+.options label{display:flex;gap:9px;align-items:flex-start;padding:9px 11px;border:1px solid var(--line);border-radius:10px;cursor:pointer;background:#10163866}
+.options label:hover{background:#4a4378}.options input{margin-top:5px;accent-color:#c6b5ff}
+button{border:0;border-radius:12px;padding:12px 18px;background:linear-gradient(120deg,#8270c6,#a08ce2);color:white;font-weight:800;font-size:.92rem;cursor:pointer;box-shadow:0 5px 18px #090d2533}
+button:hover{filter:brightness(1.12)}button.secondary{background:#3c3a68;color:#e6ddff}
+.result{display:none;margin-top:16px;padding:16px;border-radius:14px;background:#3c4775;border:1px solid #c8b8ff55;font-weight:700}
+footer{background:rgba(9,12,35,.95);border-top:1px solid var(--line);color:#c9c2e5;padding:28px 20px;text-align:center;font-size:.86rem}
+footer b{color:white}.small{font-size:.86rem;color:var(--muted)}
+a{color:#d7c9ff}
+@media(max-width:760px){header:before{width:105px;height:105px;right:8%;top:90px;opacity:.75}header:after{width:160px;height:160px;right:2%;top:62px}.hero{margin-top:38px}.hero p{max-width:75%}.span-4,.span-6,.span-8{grid-column:span 12}.section-head{display:block}.section-head .pill{margin-top:10px}.vocab-grid{grid-template-columns:1fr}.card{padding:18px}}
+@media(max-width:420px){.hero p{max-width:100%}.tag{font-size:.68rem}.top{align-items:flex-start}.hero-meta{gap:7px}.meta{font-size:.78rem}}
+</style>
+</head>
+<body>
+<header id="home">
+ <div class="top"><div class="logo">ENGLISH LEARNING HUB</div><div class="tag">MANDATORY ENGLISH • GRADE X</div></div>
+ <div class="hero">
+  <div class="eyebrow">Interactive learning website</div>
+  <h1>Learn English.<br><span>Make it matter.</span></h1>
+  <p>A simple learning guide for <b>Unit 1: Big Decisions</b> and <b>Unit 2: A Hard Life</b>. Explore the topics, review grammar, learn vocabulary, and test your understanding.</p>
+  <div class="hero-meta"><div class="meta">📘 Unit 1 — Big Decisions</div><div class="meta">📗 Unit 2 — A Hard Life</div><div class="meta">✦ Learn • Practice • Improve</div></div>
+ </div>
+</header>
+<nav><div class="nav-inner">
+<a href="#overview">Overview</a><a href="#unit1">Unit 1</a><a href="#unit2">Unit 2</a><a href="#vocabulary">Vocabulary</a><a href="#quiz">Quiz</a>
+</div></nav>
+<main>
+<section id="overview">
+ <div class="section-head"><div><div class="kicker">Start here</div><h2>Welcome to your learning space</h2><p class="sub">Use the navigation to move between sections. Read the explanations, check the examples, and finish with the quiz.</p></div><span class="pill">2 learning units</span></div>
+ <div class="grid">
+  <article class="card unit-card span-6"><span class="num">01</span><span class="pill">Unit One</span><h3>Big Decisions</h3><p>Talking about important choices, changes, goals, and plans for the future.</p><a href="#unit1">Explore Unit 1 →</a></article>
+  <article class="card unit-card span-6"><span class="num">02</span><span class="pill coral">Unit Two</span><h3>A Hard Life</h3><p>Reading about difficult experiences, stress, and people who made a difference.</p><a href="#unit2">Explore Unit 2 →</a></article>
+ </div>
+ <div class="card" style="margin-top:16px"><h3>Learning goals</h3><ul><li>Understand the main topic and theme of each unit.</li><li>Review the grammar points and sentence patterns.</li><li>Use important vocabulary in simple sentences.</li><li>Check your understanding through an interactive quiz.</li></ul></div>
+</section>
+
+<section id="unit1">
+ <div class="section-head"><div><div class="kicker">Unit 01</div><h2>Big Decisions</h2><p class="sub">The unit focuses on decisions, life changes, and plans for the future.</p></div><span class="pill">Decisions & life plans</span></div>
+ <div class="grid">
+  <article class="card span-6"><h3>Topic & theme</h3><p>People make important decisions about their education, work, relationships, and future. They think about what they want to do and make plans to reach their goals.</p><h4>Communication focus</h4><ul><li>Talking about present situations and routines.</li><li>Describing actions happening now or around now.</li><li>Talking about experiences and plans.</li><li>Making predictions and discussing future arrangements.</li></ul></article>
+  <article class="card span-6"><h3>Grammar focus: Present tenses (review)</h3>
+   <h4>1. Present simple</h4><p>For habits, routines, and facts.</p><div class="formula"> (+) S + V1(s/es) + O<br>(−) S + do/does + not + V1<br>(?) Do/Does + S + V1?</div><div class="examples"><div class="example">She studies English every day.</div><div class="example">They do not live near the school.</div><div class="example">Does he work here?</div></div>
+   <h4>2. Present continuous</h4><p>For actions happening now or temporary situations.</p><div class="formula"> (+) S + am/is/are + V-ing<br>(−) S + am/is/are + not + V-ing<br>(?) Am/Is/Are + S + V-ing?</div><div class="examples"><div class="example">I am reading a book now.</div><div class="example">She is not watching TV.</div><div class="example">Are they studying?</div></div>
+  </article>
+  <article class="card span-6"><h3>Present tenses (continued)</h3>
+   <h4>3. Present perfect</h4><p>For past actions connected to the present or experiences.</p><div class="formula"> (+) S + have/has + V3<br>(−) S + have/has + not + V3<br>(?) Have/Has + S + V3?</div><div class="examples"><div class="example">I have finished my homework.</div><div class="example">He has not visited Bali.</div><div class="example">Have you ever tried sushi?</div></div>
+   <h4>4. Present perfect continuous</h4><p>For an action that started in the past and continues, emphasizing its duration.</p><div class="formula"> (+) S + have/has + been + V-ing<br>(−) S + have/has + not + been + V-ing<br>(?) Have/Has + S + been + V-ing?</div><div class="examples"><div class="example">She has been learning English for two years.</div><div class="example">I have not been sleeping well.</div><div class="example">Have they been waiting long?</div></div>
+  </article>
+  <article class="card span-6"><h3>Grammar focus: Future forms (review)</h3>
+   <h4>1. Present continuous for arrangements</h4><div class="formula">S + am/is/are + V-ing + future time</div><p class="example">We are meeting our teacher tomorrow.</p>
+   <h4>2. Be going to</h4><p>For intentions/plans and predictions based on present evidence.</p><div class="formula"> (+) S + am/is/are + going to + V1<br>(−) S + am/is/are + not + going to + V1<br>(?) Am/Is/Are + S + going to + V1?</div><div class="examples"><div class="example">I am going to study tonight.</div><div class="example">It is not going to rain.</div><div class="example">Are you going to join the club?</div></div>
+   <h4>3. Will</h4><p>For predictions, offers, and decisions made at the moment of speaking.</p><div class="formula"> (+) S + will + V1<br>(−) S + will not (won't) + V1<br>(?) Will + S + V1?</div><div class="examples"><div class="example">I think she will succeed.</div><div class="example">I will not forget your advice.</div><div class="example">Will you help me?</div></div>
+  </article>
+  <article class="card span-12"><h3>Time markers</h3><div class="table-wrap"><table><thead><tr><th>Tense / form</th><th>Common time markers</th></tr></thead><tbody>
+  <tr><td>Present simple</td><td>always, usually, often, sometimes, every day</td></tr><tr><td>Present continuous</td><td>now, right now, at the moment, today</td></tr><tr><td>Present perfect</td><td>already, just, yet, ever, never, since, for</td></tr><tr><td>Present perfect continuous</td><td>for, since, all day, lately, recently</td></tr><tr><td>Future forms</td><td>tomorrow, next week, soon, tonight, in the future</td></tr>
+  </tbody></table></div><div class="note">Remember: the time marker is a clue, but always check the meaning of the whole sentence before choosing a tense.</div></article>
+ </div>
+</section>
+
+<section id="unit2">
+ <div class="section-head"><div><div class="kicker">Unit 02</div><h2>A Hard Life</h2><p class="sub">The unit explores difficult experiences, stress, and stories about people who made a difference.</p></div><span class="pill coral">Experiences & challenges</span></div>
+ <div class="grid">
+  <article class="card span-6"><h3>Topic & theme</h3><p>This unit discusses people who faced difficult situations and people who helped others. The reading pages include the story of Mary Prince and the history of the slave trade. Another section discusses stress and ways to manage it.</p><h4>Communication focus</h4><ul><li>Talking about past events and experiences.</li><li>Describing an action that was in progress in the past.</li><li>Explaining which past event happened first.</li><li>Expressing dissatisfaction and discussing stress.</li></ul></article>
+  <article class="card span-6"><h3>Grammar focus: Narrative tenses (review)</h3>
+   <h4>1. Past simple</h4><p>For completed actions or events in the past.</p><div class="formula"> (+) S + V2 + O<br>(−) S + did not + V1<br>(?) Did + S + V1?</div><div class="examples"><div class="example">She visited her grandmother yesterday.</div><div class="example">They did not go to school.</div><div class="example">Did he call you?</div></div>
+   <h4>2. Past continuous</h4><p>For an action in progress at a particular time in the past.</p><div class="formula"> (+) S + was/were + V-ing<br>(−) S + was/were + not + V-ing<br>(?) Was/Were + S + V-ing?</div><div class="examples"><div class="example">I was reading at 8 p.m.</div><div class="example">They were not sleeping.</div><div class="example">Were you waiting for me?</div></div>
+  </article>
+  <article class="card span-6"><h3>Narrative tenses (continued)</h3>
+   <h4>3. Past perfect</h4><p>For an action completed before another past action or time.</p><div class="formula"> (+) S + had + V3<br>(−) S + had not + V3<br>(?) Had + S + V3?</div><div class="examples"><div class="example">The train had left before we arrived.</div><div class="example">She had not seen the film before.</div><div class="example">Had they finished the work?</div></div>
+   <h4>4. Past perfect continuous</h4><p>For an action that had continued for a period before another past event.</p><div class="formula"> (+) S + had + been + V-ing<br>(−) S + had not + been + V-ing<br>(?) Had + S + been + V-ing?</div><div class="examples"><div class="example">He had been working for hours before he rested.</div><div class="example">I had not been feeling well.</div><div class="example">Had you been waiting long?</div></div>
+  </article>
+  <article class="card span-6"><h3>Using narrative tenses</h3><ul><li><b>Past simple:</b> the main events in a story.</li><li><b>Past continuous:</b> background actions or an action in progress.</li><li><b>Past perfect:</b> an earlier event before another past event.</li><li><b>Past perfect continuous:</b> emphasizes how long an earlier action continued.</li></ul><div class="note">Example: I <b>was walking</b> home when it <b>started</b> to rain. I <b>had forgotten</b> my umbrella.</div></article>
+ </div>
+</section>
+
+<section id="vocabulary">
+ <div class="section-head"><div><div class="kicker">Useful words</div><h2>Key vocabulary</h2><p class="sub">Words and phrases connected to the topics and reading sections in Units 1 and 2.</p></div></div>
+ <div class="grid">
+  <article class="card span-6"><h3>Unit 1 — Making changes & life plans</h3><div class="vocab-grid">
+   <div class="word"><b>make a change</b><small>membuat perubahan</small><br><small>Example: I want to make a change.</small></div>
+   <div class="word"><b>get a job</b><small>mendapatkan pekerjaan</small><br><small>Example: She wants to get a job.</small></div>
+   <div class="word"><b>get married</b><small>menikah</small><br><small>Example: They plan to get married.</small></div>
+   <div class="word"><b>start a family</b><small>memulai keluarga</small><br><small>Example: They want to start a family.</small></div>
+   <div class="word"><b>travel the world</b><small>berkeliling dunia</small><br><small>Example: I hope to travel the world.</small></div>
+   <div class="word"><b>settle down</b><small>menetap / hidup lebih mapan</small><br><small>Example: He wants to settle down.</small></div>
+   <div class="word"><b>start a career</b><small>memulai karier</small><br><small>Example: She will start a career in design.</small></div>
+   <div class="word"><b>get a degree</b><small>meraih gelar</small><br><small>Example: I want to get a degree.</small></div>
+   <div class="word"><b>get promoted</b><small>mendapat promosi jabatan</small><br><small>Example: He hopes to get promoted.</small></div>
+   <div class="word"><b>leave school</b><small>menyelesaikan / meninggalkan sekolah</small><br><small>Example: What will you do when you leave school?</small></div>
+   <div class="word"><b>retire</b><small>pensiun</small><br><small>Example: My uncle plans to retire.</small></div>
+   <div class="word"><b>look forward to</b><small>menantikan</small><br><small>Example: I look forward to the trip.</small></div>
+  </div></article>
+  <article class="card span-6"><h3>Unit 2 — Difficult experiences & stress</h3><div class="vocab-grid">
+   <div class="word"><b>stress</b><small>stres / tekanan</small><br><small>Example: Too much stress can be difficult.</small></div>
+   <div class="word"><b>stressed</b><small>merasa tertekan</small><br><small>Example: I feel stressed before exams.</small></div>
+   <div class="word"><b>pressure</b><small>tekanan</small><br><small>Example: Students sometimes feel pressure.</small></div>
+   <div class="word"><b>cope with</b><small>mengatasi / menghadapi</small><br><small>Example: Exercise can help us cope with stress.</small></div>
+   <div class="word"><b>manage</b><small>mengelola / mengatur</small><br><small>Example: She manages her time well.</small></div>
+   <div class="word"><b>challenge</b><small>tantangan</small><br><small>Example: Learning a language is a challenge.</small></div>
+   <div class="word"><b>experience</b><small>pengalaman</small><br><small>Example: It was a difficult experience.</small></div>
+   <div class="word"><b>discrimination</b><small>diskriminasi / perlakuan tidak adil</small><br><small>Example: The story discusses discrimination.</small></div>
+   <div class="word"><b>freedom</b><small>kebebasan</small><br><small>Example: Everyone deserves freedom.</small></div>
+   <div class="word"><b>escape</b><small>melarikan diri / lolos</small><br><small>Example: The character tried to escape.</small></div>
+   <div class="word"><b>improve</b><small>memperbaiki / meningkatkan</small><br><small>Example: We can improve our habits.</small></div>
+   <div class="word"><b>support</b><small>dukungan / mendukung</small><br><small>Example: Friends can give us support.</small></div>
+  </div><p class="small" style="margin-top:12px">Note: Unit 2 words are selected from the unit's reading and life-competencies themes; they are not presented as a copied textbook word list.</p></article>
+ </div>
+</section>
+
+<section id="quiz">
+ <div class="section-head"><div><div class="kicker">Check your understanding</div><h2>Interactive practice quiz</h2><p class="sub">10 multiple-choice questions: 5 questions from Unit 1 and 5 from Unit 2. Choose one answer for each question, then check your score.</p></div><span class="pill">10 questions</span></div>
+ <div class="card">
+  <form id="quizForm">
+   <div id="questions"></div>
+   <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:20px"><button type="submit">Check my answers</button><button type="button" class="secondary" id="resetBtn">Try again</button></div>
+  </form>
+  <div class="result" id="result" aria-live="polite"></div>
+ </div>
+</section>
+</main>
+<footer><b>English Learning Hub</b><br>Grade X • Mandatory English • Units 1 & 2<br><span style="color:#9eb6ae">Keep learning, keep growing.</span></footer>
+<script>
+const quiz = [
+ {u:"Unit 1",q:"Which sentence uses the present simple correctly?",o:["She study every day.","She studies every day.","She studying every day."],a:1,e:"With he/she/it, add -s or -es to the verb in the present simple."},
+ {u:"Unit 1",q:"Choose the correct present continuous sentence.",o:["I am reading now.","I reading now.","I reads now."],a:0,e:"Present continuous = am/is/are + verb-ing."},
+ {u:"Unit 1",q:"Which word can be a present perfect time marker?",o:["yesterday","already","tomorrow"],a:1,e:"Already is commonly used with the present perfect."},
+ {u:"Unit 1",q:"Complete: We _____ our teacher tomorrow. (future arrangement)",o:["meet","are meeting","met"],a:1,e:"Present continuous can describe a fixed future arrangement."},
+ {u:"Unit 1",q:"Which phrase means 'mendapat promosi jabatan'?",o:["get promoted","get married","settle down"],a:0,e:"Get promoted means to receive a higher position at work."},
+ {u:"Unit 2",q:"Which tense is used for a completed action in the past?",o:["Present simple","Past simple","Future continuous"],a:1,e:"Past simple is used for completed past events."},
+ {u:"Unit 2",q:"Choose the correct past continuous form.",o:["They was waiting.","They were waiting.","They are waiting."],a:1,e:"Use were with they, followed by verb-ing."},
+ {u:"Unit 2",q:"Complete: The film _____ before we arrived.",o:["had started","has start","was start"],a:0,e:"Past perfect = had + past participle (V3)."},
+ {u:"Unit 2",q:"What does 'cope with' mean?",o:["menghindari selamanya","menghadapi atau mengatasi","membuat rencana"],a:1,e:"Cope with means to manage or deal with a difficult situation."},
+ {u:"Unit 2",q:"Which word means 'tekanan'?",o:["freedom","support","pressure"],a:2,e:"Pressure means a feeling of stress or demands placed on someone."}
+];
+const root=document.getElementById("questions");
+quiz.forEach((item,i)=>{
+ const box=document.createElement("div");box.className="quiz-q";
+ const p=document.createElement("p");p.textContent=(i+1)+". ["+item.u+"] "+item.q;box.appendChild(p);
+ const opts=document.createElement("div");opts.className="options";
+ item.o.forEach((choice,j)=>{
+  const label=document.createElement("label");
+  const input=document.createElement("input");input.type="radio";input.name="q"+i;input.value=j;
+  const span=document.createElement("span");span.textContent=choice;
+  label.append(input,span);opts.appendChild(label);
+ });
+ box.appendChild(opts);root.appendChild(box);
+});
+document.getElementById("quizForm").addEventListener("submit",e=>{
+ e.preventDefault();let score=0,answered=0;const details=[];
+ quiz.forEach((item,i)=>{
+  const chosen=document.querySelector('input[name="q'+i+'"]:checked');
+  if(chosen){answered++;if(Number(chosen.value)===item.a)score++;}
+  details.push((i+1)+". "+(chosen&&Number(chosen.value)===item.a?"✓ Correct":"✗ Correct answer: "+item.o[item.a])+" — "+item.e);
+ });
+ const result=document.getElementById("result");result.style.display="block";
+ result.innerHTML="<div style='font-size:1.35rem'>Your score: "+score+"/10 ("+(score*10)+"%)</div><div style='font-weight:500;margin:5px 0 12px'>You answered "+answered+" of 10 questions.</div><div style='font-weight:500;font-size:.9rem;line-height:1.8'>"+details.join("<br>")+"</div>";
+ result.scrollIntoView({behavior:"smooth",block:"nearest"});
+});
+document.getElementById("resetBtn").addEventListener("click",()=>{
+ document.getElementById("quizForm").reset();const result=document.getElementById("result");result.style.display="none";result.innerHTML="";
+});
+const links=[...document.querySelectorAll("nav a")];
+const sections=links.map(a=>document.querySelector(a.getAttribute("href")));
+window.addEventListener("scroll",()=>{let current="";sections.forEach(s=>{if(s&&window.scrollY>=s.offsetTop-130)current=s.id});links.forEach(a=>a.classList.toggle("active",a.getAttribute("href")==="#"+current));});
+</script>
+</body>
+</html>
